@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-base-content;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-primary;
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl font-semibold tracking-tight text-base-content md:text-[2.25rem] md:leading-tight;
+  }
+
+  .section-subtitle {
+    @apply mt-4 max-w-2xl text-base leading-relaxed text-base-content/60 md:text-lg;
+  }
+
+  .pro-card {
+    @apply rounded-xl border border-base-300/80 bg-base-100 p-6 transition-colors duration-200;
+  }
+
+  .pro-card:hover {
+    @apply border-primary/20;
+  }
+
+  .icon-box {
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-base-200 text-primary;
+  }
+
+  .nav-link {
+    @apply rounded-md px-3 py-2 text-sm font-medium text-base-content/70 transition-colors hover:bg-base-200 hover:text-base-content;
+  }
+
+  .btn-brand {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-content shadow-soft transition-all hover:bg-brand-700;
+  }
+
+  .btn-brand-outline {
+    @apply inline-flex items-center justify-center rounded-lg border border-base-300 bg-base-100 px-5 py-2.5 text-sm font-semibold text-base-content transition-all hover:border-primary/30 hover:bg-base-200;
+  }
+
+  .stat-item {
+    @apply border-l border-base-300 pl-5 first:border-l-0 first:pl-0;
+  }
+
+  .timeline-step {
+    @apply relative flex gap-4 pb-10 last:pb-0 lg:flex-col lg:items-center lg:pb-0 lg:text-center;
+  }
+
+  .timeline-step:not(:last-child)::before {
+    @apply absolute left-5 top-10 hidden h-[calc(100%-2rem)] w-px bg-base-300 content-[''] lg:left-1/2 lg:top-12 lg:block lg:h-px lg:w-full lg:-translate-x-1/2;
+  }
+
+  .faq-item {
+    @apply rounded-xl border border-base-300/80 bg-base-100;
+  }
+}

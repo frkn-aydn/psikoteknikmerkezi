@@ -1,0 +1,16 @@
+{
+  "name": "canikpsikoteknik",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/css/styles.css --watch",
+    "preview": "npm run build && python3 -m http.server 8080 --directory dist"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "daisyui": "^4.12.14",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}
